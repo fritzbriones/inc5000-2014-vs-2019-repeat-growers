@@ -1,5 +1,7 @@
 # Inc. 5000 (2014), Five Years Later: Is Fast Growth a One-Time Burst?
 
+> 📝 **[Read the one-page decision memo](DECISION_MEMO.md)**: the recommendation, expected impact, risks and next step for decision-makers.
+
 A Python and Jupyter analysis of all **5,000 companies** on the 2014 Inc. 5000 (the fastest-growing private U.S. companies, ranked by revenue growth from 2010 to 2013). It then follows them to the **2019 list** to see which companies kept growing.
 
 📓 **[Open the notebook](notebooks/inc5000_2014_analysis.ipynb)**. It runs top to bottom, and GitHub displays it with every chart and table.
